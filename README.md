@@ -7,7 +7,7 @@ What interests me is the part that comes after "wow, it works". Is it true? Can 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/AdrienEdoukou/agent-skills"><img src="images/agent-skills.webp" alt="Twenty skills to work better with AI"></a><br><b><a href="https://github.com/AdrienEdoukou/agent-skills">Agent Skills</a></b><br>Twenty skills to work better with AI assistants. Each one is tested with and without, and the results are published, good or bad.</td>
-<td width="50%" valign="top"><a href="https://github.com/AdrienEdoukou/agent-relay"><img src="images/agent-relay.webp" alt="Agent Relay"></a><br><b><a href="https://github.com/AdrienEdoukou/agent-relay">Agent Relay</a></b><br>Passes a task from one assistant to the next, never twice. Its first job was to find the flaws in itself. It found three.</td>
+<td width="50%" valign="top"><a href="https://github.com/AdrienEdoukou/agent-relay"><img src="images/agent-relay.webp" alt="Agent Relay"></a><br><b><a href="https://github.com/AdrienEdoukou/agent-relay">Agent Relay</a></b><br>Passes a task from one assistant to the next, never twice. Its first jobs were to find the flaws in itself. It found ten.</td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/AdrienEdoukou/documents-mcp"><img src="images/documents-mcp.webp" alt="documents-mcp"></a><br><b><a href="https://github.com/AdrienEdoukou/documents-mcp">documents-mcp</a></b><br>Answers from your own files, with the file and the line behind every claim. One read-only file, no model to download.</td>
