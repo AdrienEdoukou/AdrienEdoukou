@@ -6,7 +6,7 @@ What interests me is the part that comes after "wow, it works". Is it true? Can 
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/AdrienEdoukou/agent-skills"><img src="images/agent-skills.webp" alt="Twenty skills to work better with AI"></a><br><b><a href="https://github.com/AdrienEdoukou/agent-skills">Agent Skills</a></b><br>Twenty skills to work better with AI assistants. Each one is tested with and without, and the results are published, good or bad.</td>
+<td width="50%" valign="top"><a href="https://github.com/AdrienEdoukou/agent-skills"><img src="images/agent-skills.webp" alt="Twenty skills to work better with AI"></a><br><b><a href="https://github.com/AdrienEdoukou/agent-skills">Agent Skills</a></b><br>Twenty skills to work better with AI assistants. In my tests, 49 answers out of 57 met every criterion on the first try. Without the skills, 19.</td>
 <td width="50%" valign="top"><a href="https://github.com/AdrienEdoukou/agent-relay"><img src="images/agent-relay.webp" alt="Agent Relay"></a><br><b><a href="https://github.com/AdrienEdoukou/agent-relay">Agent Relay</a></b><br>Passes a task from one assistant to the next, and never runs one twice without asking. Its first jobs were to find its own flaws: sixteen, all fixed.</td>
 </tr>
 <tr>
@@ -18,6 +18,12 @@ What interests me is the part that comes after "wow, it works". Is it true? Can 
 <td valign="top"><a href="https://github.com/AdrienEdoukou/tyrelab"><img src="images/tyrelab.webp" alt="TYRELAB"></a><br><b><a href="https://github.com/AdrienEdoukou/tyrelab">TYRELAB</a></b><br>A race tire you can take to its limit, in your browser. I'm obsessed with Formula 1, and with explaining things.</td>
 </tr>
 </table>
+
+## Measured
+
+<a href="https://github.com/AdrienEdoukou/agent-skills/blob/main/docs/results.md"><img src="images/gain.webp" alt="With my skills, 2.6 times as many Claude answers meet every criterion on the first try: 49 of 57, against 19 of 57 without."></a>
+
+Same requests, same model, with and without my skills. The tests are mine and they are small, so [the full results](https://github.com/AdrienEdoukou/agent-skills/blob/main/docs/results.md) also show what didn't help.
 
 ## How I work
 
