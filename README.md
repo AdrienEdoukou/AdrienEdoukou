@@ -7,11 +7,11 @@ What interests me is the part that comes after "wow, it works". Is it true? Can 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/AdrienEdoukou/agent-skills"><img src="images/agent-skills.webp" alt="Twenty skills to work better with AI"></a><br><b><a href="https://github.com/AdrienEdoukou/agent-skills">Agent Skills</a></b><br>Twenty skills to work better with AI assistants. Each one is tested with and without, and the results are published, good or bad.</td>
-<td width="50%" valign="top"><a href="https://github.com/AdrienEdoukou/agent-relay"><img src="images/agent-relay.webp" alt="Agent Relay"></a><br><b><a href="https://github.com/AdrienEdoukou/agent-relay">Agent Relay</a></b><br>Passes a task from one assistant to the next, never twice. Its first jobs were to find the flaws in itself. It found ten.</td>
+<td width="50%" valign="top"><a href="https://github.com/AdrienEdoukou/agent-relay"><img src="images/agent-relay.webp" alt="Agent Relay"></a><br><b><a href="https://github.com/AdrienEdoukou/agent-relay">Agent Relay</a></b><br>Passes a task from one assistant to the next, and never runs one twice without asking. Its first jobs were to find its own flaws: sixteen, all fixed.</td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/AdrienEdoukou/documents-mcp"><img src="images/documents-mcp.webp" alt="documents-mcp"></a><br><b><a href="https://github.com/AdrienEdoukou/documents-mcp">documents-mcp</a></b><br>Answers from your own files, with the file and the line behind every claim. One read-only file, no model to download.</td>
-<td valign="top"><a href="https://github.com/AdrienEdoukou/subtitle-translator"><img src="images/subtitle-translator.webp" alt="Subtitle Translator"></a><br><b><a href="https://github.com/AdrienEdoukou/subtitle-translator">Subtitle Translator</a></b><br>AI translation that refuses every line it can't place. No match, no subtitle.</td>
+<td valign="top"><a href="https://github.com/AdrienEdoukou/subtitle-translator"><img src="images/subtitle-translator.webp" alt="Subtitle Translator"></a><br><b><a href="https://github.com/AdrienEdoukou/subtitle-translator">Subtitle Translator</a></b><br>AI translation that checks where every line belongs. No match, no translation: it asks again, and says what's left.</td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/AdrienEdoukou/brightly"><img src="images/brightly.webp" alt="Brightly"></a><br><b><a href="https://github.com/AdrienEdoukou/brightly">Brightly</a></b><br>A Mac app that controls the light of your screen. How it was designed, and the night the screen went black.</td>
@@ -29,6 +29,6 @@ By day, I coordinate IT support, so I've seen what bad software does to good peo
 
 ## Talk to me
 
-I'm in Angers, France, and I work in French, English and Spanish. I'd like to join a small team with an AI product worth caring about, remotely.
+I'm based in France, and I work in French, English and Spanish. I'd like to join a small team with an AI product worth caring about, remotely.
 
 [Portfolio](https://claude.ai/artifact/HmM3AZmdJktjnbNrNP5FUB) · [LinkedIn](https://www.linkedin.com/in/adrienedoukou)
